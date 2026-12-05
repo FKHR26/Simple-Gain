@@ -12,7 +12,7 @@ A simple gain control audio plugin built with **C++20** and the **JUCE Framework
 
 ## Preview
 
-<img width="269" height="224" alt="Screenshot 2026-12-05 184328" src="https://github.com/user-attachments/assets/b41dfd1c-defc-440e-9063-b4778509b072" />
+<img width="269" height="224" alt="Screenshot 2026-12-05 191348" src="https://github.com/user-attachments/assets/def9a5de-9950-457d-acd9-d3e830bdddd3" />
 
 ## Built With
 
