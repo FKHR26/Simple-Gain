@@ -329,6 +329,8 @@ void SimpleGainAudioProcessorEditor::paint(
 
     graphics.setFont(
         juce::FontOptions(24.0f)
+            .withName("Inter")
+            .withStyle("Bold")
     );
 
     graphics.drawFittedText(
