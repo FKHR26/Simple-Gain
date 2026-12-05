@@ -1,0 +1,27 @@
+# CMake build directories
+build/
+build-*/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.pdb
+*.ilk
+
+# Compiled binaries
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
